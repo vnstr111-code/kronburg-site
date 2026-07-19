@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# Local backups (not for deploy)
+index.backup-*.html
+
+# Logs / temp
+*.log
