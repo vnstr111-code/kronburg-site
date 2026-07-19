@@ -472,6 +472,30 @@ footer{background:var(--navy3);padding:72px 56px 40px;border-top:1px solid rgba(
 }
 @keyframes flowX{0%{left:-80px}100%{left:100%}}
 
+/* ── Mobile menu (hamburger) ── */
+.nav-burger{display:none;flex-direction:column;justify-content:center;gap:5px;width:36px;height:36px;background:none;border:none;cursor:pointer;padding:7px;margin-left:4px}
+.nav-burger span{display:block;height:2px;width:22px;background:#fff;border-radius:2px;transition:transform .3s cubic-bezier(.16,1,.3,1),opacity .2s}
+nav.menu-open .nav-burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+nav.menu-open .nav-burger span:nth-child(2){opacity:0}
+nav.menu-open .nav-burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:900px){
+  .nav-burger{display:flex}
+  .nav-links{
+    display:flex!important;flex-direction:column;align-items:stretch;gap:0;
+    position:fixed;top:64px;left:0;right:0;z-index:190;
+    background:rgba(7,21,36,.99);backdrop-filter:blur(16px);
+    padding:8px 20px 24px;border-bottom:1px solid rgba(255,255,255,.08);
+    transform:translateY(-115%);opacity:0;pointer-events:none;
+    transition:transform .38s cubic-bezier(.16,1,.3,1),opacity .3s;
+    max-height:calc(100vh - 64px);overflow-y:auto;
+  }
+  nav.menu-open .nav-links{transform:none;opacity:1;pointer-events:auto}
+  .nav-links li{width:100%}
+  .nav-links a{display:block;width:100%;padding:17px 2px;font-size:13px;letter-spacing:.1em;color:rgba(255,255,255,.7);border-bottom:1px solid rgba(255,255,255,.06)}
+  .nav-links a:hover{color:#fff;padding-left:8px}
+}
+@media(max-width:600px){.nav-cta{display:none}}
+
 /* ── News section ── */
 .news-section{background:var(--navy3);padding:104px 56px;border-top:1px solid rgba(255,255,255,.05)}
 .news-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:44px;flex-wrap:wrap}
@@ -558,6 +582,7 @@ footer{background:var(--navy3);padding:72px 56px 40px;border-top:1px solid rgba(
       <button class="lang-btn" onclick="setLang('uk')">UA</button>
     </div>
     <a href="#contacts" class="nav-cta" data-en="Discuss a Project" data-uk="Обговорити проєкт">Discuss a Project</a>
+    <button class="nav-burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
 </nav>
 
@@ -1588,6 +1613,21 @@ function setLang(lang) {
       var _sl = window.setLang;
       window.setLang = function(x){ _sl(x); if(filtersBox){ filtersBox.querySelectorAll('.news-chip').forEach(function(c){ var l=lang(); c.textContent = c.getAttribute('data-'+l); }); } render(); };
     }
+  })();
+
+  /* ---- 8e. Mobile menu ---- */
+  (function(){
+    var burger = document.querySelector('.nav-burger');
+    var navEl = document.querySelector('nav');
+    if(!burger || !navEl) return;
+    function close(){ navEl.classList.remove('menu-open'); burger.setAttribute('aria-expanded','false'); document.body.style.overflow=''; }
+    burger.addEventListener('click', function(){
+      var open = navEl.classList.toggle('menu-open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      document.body.style.overflow = open ? 'hidden' : '';
+    });
+    navEl.querySelectorAll('.nav-links a').forEach(function(a){ a.addEventListener('click', close); });
+    window.addEventListener('resize', function(){ if(window.innerWidth > 900) close(); });
   })();
 
   /* ---- 9. Wire scroll listener (progress) ---- */
