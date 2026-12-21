@@ -15,6 +15,7 @@
      uk:     { title: "…", summary: "…" }
    }
    Newest items go first.
+   Company perspectives are stored separately in comments, keyed by item id.
    ──────────────────────────────────────────────────────────── */
 window.KRON_NEWS = {
   enabled: true,          // kill switch: set false to pause the public feed
@@ -104,5 +105,31 @@ window.KRON_NEWS = {
         summary: "На Конференції з відновлення України 2026 у Гданську Україна підписала 28 угод на суму майже €2 млрд для відбудови та розширення енергетичного сектору. Серед домовленостей — €900 млн на газотурбінну електростанцію потужністю 650 МВт, фінансування нових вітропарків і кредит ЄБРР на €90 млн для ремонту підстанцій «Укренерго»."
       }
     }
-  ]
+  ],
+  comments: {
+    "2026-12-18-entsoe-grid-interconnections": {
+      en: "For a solar farm, the practical question is whether the local grid can carry surplus power to the new cross-border line at midday.",
+      uk: "Для власника СЕС важливо, чи зможе місцева мережа передати полуденний надлишок електроенергії до нової міждержавної лінії."
+    },
+    "2026-12-15-ukraine-new-wind-capacity": {
+      en: "For us, the key measure is how much electricity the new wind farms supply when Ukraine faces a power shortage.",
+      uk: "Для нас ключовий показник — скільки електроенергії нові вітропарки дають Україні саме в години дефіциту."
+    },
+    "2026-07-14-solar-eu-record": {
+      en: "Businesses with on-site solar can compare how much power they use as it is generated with how much is worth storing for the evening.",
+      uk: "Підприємству з власною СЕС варто оцінити, яку частку денного виробітку воно може спожити одразу, а яку доцільно зберегти до вечора."
+    },
+    "2026-07-10-poland-offshore-wind": {
+      en: "After the first turbines start delivering power, the timeline for connecting the rest helps buyers plan how much electricity they can count on.",
+      uk: "Після запуску перших турбін покупцям електроенергії важливо знати графік підключення решти, щоб планувати обсяги постачання."
+    },
+    "2026-07-06-eu-quarterly-solar-ev": {
+      en: "Businesses with electric fleets can use more of their own solar power by scheduling charging around peak generation.",
+      uk: "Підприємство з електричним автопарком може споживати більше енергії власної СЕС, якщо заряджатиме авто в години пікового виробітку."
+    },
+    "2026-06-27-ukraine-energy-deals": {
+      en: "For communities waiting for power infrastructure to be restored, the next milestones are equipment delivery, installation and grid connection.",
+      uk: "Для громад, які чекають на відновлення електропостачання, наступні важливі етапи — доставка обладнання, його монтаж і підключення до мережі."
+    }
+  }
 };
