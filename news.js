@@ -26,12 +26,12 @@ window.KRON_NEWS = {
       tags: ["Europe", "Grid", "Investment", "Markets"],
       source: { name: "ENTSO-E", url: "https://www.entsoe.eu/news/2026/12/18/draft-tyndp-2026-electricity-grid-investment-creates-value-far-beyond-infrastructure/" },
       en: {
-        title: "ENTSO-E sees scope to cut renewable curtailment by up to 61 TWh a year",
-        summary: "ENTSO-E estimates that new cross-border power links could prevent up to 61 TWh of renewable electricity from going unused each year by 2040. Its draft ten-year network plan also projects that up to €4 billion in additional annual grid investment could reduce annual power system costs by up to €8 billion."
+        title: "New grid links could cut renewable curtailment by up to 61 TWh a year by 2040",
+        summary: "ENTSO-E estimates that by 2040, new cross-border power lines could allow Europe to use up to 61 TWh of wind and solar electricity a year that would otherwise be curtailed. Its draft ten-year network plan also projects that by 2040, investing up to an extra €4 billion a year in grids could cut annual European power system costs by up to €8 billion."
       },
       uk: {
         title: "Нові лінії між країнами Європи можуть зменшити обмеження генерації з ВДЕ",
-        summary: "Нові міждержавні лінії дадуть змогу рідше обмежувати роботу вітрових і сонячних станцій. За оцінкою ENTSO-E, до 2040 року це може забезпечити споживачам Європи до 61 ТВт·год додаткової електроенергії з відновлюваних джерел на рік. За розрахунками у проєкті десятирічного плану розвитку мереж, додаткові інвестиції до 4 млрд євро на рік можуть зменшити щорічні витрати енергосистеми Європи на суму до 8 млрд євро."
+        summary: "За оцінкою ENTSO-E, завдяки новим міждержавним лініям Європа до 2040 року могла б щороку використовувати до 61 ТВт·год електроенергії з вітру й сонця, виробництво якої інакше довелося б обмежити. Згідно з проєктом десятирічного плану розвитку мереж, додаткові інвестиції в електромережі до 4 млрд євро на рік можуть до 2040 року зменшити щорічні витрати енергосистеми Європи на суму до 8 млрд євро."
       }
     },
     {
@@ -41,11 +41,11 @@ window.KRON_NEWS = {
       source: { name: "Interfax-Ukraine", url: "https://interfax.com.ua/news/press-conference/1252617-amp.html" },
       en: {
         title: "Ukraine connects 589.4 MW of new wind capacity in 2026",
-        summary: "By 15 December, Ukraine had connected 589.4 MW of new wind capacity to the grid in 2026, according to Andriy Konechenkov, chair of the Ukrainian Wind Energy Association. The industry completed 394 MW of wind capacity over the previous four years combined."
+        summary: "On 15 December, Andriy Konechenkov, chair of the Ukrainian Wind Energy Association, said Ukraine had connected 589.4 MW of new wind capacity to the grid so far in 2026. He said wind farms with a combined capacity of 394 MW were completed during the previous four years of war."
       },
       uk: {
         title: "В Україні у 2026 році до мережі приєднали 589,4 МВт нових вітрових потужностей",
-        summary: "Від початку року до 15 грудня в Україні приєднали до мережі 589,4 МВт нових потужностей ВЕС, повідомив голова правління Української вітроенергетичної асоціації Андрій Конеченков. За його словами, за чотири попередні роки разом в Україні добудували вітроелектростанції загальною потужністю 394 МВт."
+        summary: "Від початку 2026 року в Україні до мережі приєднали 589,4 МВт нових потужностей ВЕС. Про це 15 грудня повідомив голова правління Української вітроенергетичної асоціації Андрій Конеченков. За його словами, за чотири попередні роки війни в Україні добудували вітроелектростанції загальною потужністю 394 МВт."
       }
     },
     {
@@ -55,11 +55,11 @@ window.KRON_NEWS = {
       source: { name: "Euronews", url: "https://www.euronews.com/2026/07/14/solar-generated-record-25-of-eu-power-in-june-with-germany-spain-and-poland-leading-the-ra" },
       en: {
         title: "Solar hits record 25% of EU electricity in June, becoming top source",
-        summary: "Solar generated a record 52 TWh in June 2026, meeting a quarter of EU electricity demand and becoming the bloc's single largest power source for the first time — ahead of nuclear (21%), gas (15%) and wind (14%). Germany reached a 36% solar share and Spain 34%, according to analysis by climate think tank Ember."
+        summary: "Solar generated a record 52 TWh in June 2026, accounting for a quarter of EU electricity generation and leading nuclear (21%), gas (15%) and wind (14%). Solar accounted for 36% of generation in Germany and 34% in Spain, according to energy think tank Ember."
       },
       uk: {
-        title: "Сонячна генерація вперше дала рекордні 25% електроенергії ЄС у червні",
-        summary: "У червні 2026 року сонячні електростанції виробили рекордні 52 ТВт·год, покривши чверть попиту ЄС на електроенергію та вперше ставши найбільшим окремим джерелом енергії блоку — випередивши атомну (21%), газову (15%) і вітрову (14%) генерацію. За даними аналітичного центру Ember, у Німеччині частка сонячної генерації сягнула 36%, а в Іспанії — 34%."
+        title: "У червні сонячні електростанції стали лідерами в ЄС із рекордною часткою 25%",
+        summary: "У червні 2026 року сонячні електростанції виробили рекордні 52 ТВт·год, або чверть усієї електроенергії в ЄС. Вони випередили атомні (21%), газові (15%) та вітрові (14%) електростанції. За даними аналітичного центру Ember, у Німеччині частка сонячної генерації сягнула 36%, а в Іспанії — 34%."
       }
     },
     {
