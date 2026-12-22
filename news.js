@@ -18,14 +18,65 @@
    Company perspectives are stored separately in comments, keyed by item id.
    ──────────────────────────────────────────────────────────── */
 window.KRON_NEWS = {
-  enabled: true,          // kill switch: set false to pause the public feed
-  updated: "2026-12-21",  // last autopilot run (YYYY-MM-DD), set by the pipeline
+  enabled: true,
+  updated: "2026-12-22",
   items: [
+    {
+      id: "2026-12-21-enbw-neckarwestheim-battery",
+      date: "2026-12-21",
+      tags: [
+        "Europe",
+        "Investment",
+        "Grid"
+      ],
+      source: {
+        name: "TaiyangNews",
+        url: "https://taiyangnews.info/business/enbw-approves-27-gwh-battery-storage-project-in-germany"
+      },
+      en: {
+        title: "EnBW approves 2.7 GWh battery at former German nuclear plant site",
+        summary: "EnBW has taken the final investment decision on a 535 MW battery with a storage capacity of 2.7 GWh at its former Neckarwestheim nuclear plant site in Germany. The company aims to commission it in 2029, but the project still needs a building permit. EnBW says it will be financed through electricity sales without government subsidies."
+      },
+      uk: {
+        title: "EnBW збудує накопичувач на 2,7 ГВт·год на місці колишньої АЕС у Німеччині",
+        summary: "EnBW ухвалила остаточне інвестиційне рішення щодо будівництва батарейного накопичувача потужністю 535 МВт і ємністю 2,7 ГВт·год на майданчику колишньої АЕС «Неккарвестгайм» у Німеччині. Компанія планує ввести його в експлуатацію у 2029 році, але проєкт ще потребує дозволу на будівництво. За словами EnBW, його профінансують за рахунок продажу електроенергії, без державних субсидій."
+      }
+    },
+    {
+      id: "2026-12-18-ukraine-green-auctions-2027",
+      date: "2026-12-18",
+      tags: [
+        "Ukraine",
+        "Policy",
+        "Wind",
+        "Solar"
+      ],
+      source: {
+        name: "Interfax-Ukraine",
+        url: "https://interfax.com.ua/news/economic/1254874.html"
+      },
+      en: {
+        title: "Ukraine schedules 1 GW of renewable energy auctions for February to July 2027",
+        summary: "Under a government order dated 16 December 2026, Ukraine plans to auction support for 700 MW of wind in February 2027, 50 MW of solar and 150 MW of other renewables in April, and 100 MW of solar with storage in July. Solar and wind projects may be built only in Kyiv and specified regions. Price caps are 8 euro cents per kWh for wind and solar, and 12 euro cents per kWh for solar with storage and other renewables."
+      },
+      uk: {
+        title: "Україна запланувала аукціони ВДЕ на 1 ГВт на лютий–липень 2027 року",
+        summary: "Згідно з розпорядженням уряду від 16 грудня 2026 року, Україна планує розподілити на аукціонах підтримку для 700 МВт вітрової генерації в лютому 2027 року, 50 МВт сонячної та 150 МВт інших видів ВДЕ у квітні, а також 100 МВт СЕС із накопичувачами в липні. Будувати СЕС і ВЕС можна буде лише в Києві та визначених областях. Гранична ціна становить 8 євроцентів за кВт·год для вітру й сонця та 12 євроцентів за кВт·год для СЕС із накопичувачами й інших ВДЕ."
+      }
+    },
     {
       id: "2026-12-18-entsoe-grid-interconnections",
       date: "2026-12-18",
-      tags: ["Europe", "Grid", "Investment", "Markets"],
-      source: { name: "ENTSO-E", url: "https://www.entsoe.eu/news/2026/12/18/draft-tyndp-2026-electricity-grid-investment-creates-value-far-beyond-infrastructure/" },
+      tags: [
+        "Europe",
+        "Grid",
+        "Investment",
+        "Markets"
+      ],
+      source: {
+        name: "ENTSO-E",
+        url: "https://www.entsoe.eu/news/2026/12/18/draft-tyndp-2026-electricity-grid-investment-creates-value-far-beyond-infrastructure/"
+      },
       en: {
         title: "New grid links could cut renewable curtailment by up to 61 TWh a year by 2040",
         summary: "ENTSO-E estimates that by 2040, new cross-border power lines could allow Europe to use up to 61 TWh of wind and solar electricity a year that would otherwise be curtailed. Its draft ten-year network plan also projects that by 2040, investing up to an extra €4 billion a year in grids could cut annual European power system costs by up to €8 billion."
@@ -38,8 +89,15 @@ window.KRON_NEWS = {
     {
       id: "2026-12-15-ukraine-new-wind-capacity",
       date: "2026-12-15",
-      tags: ["Ukraine", "Wind", "Grid"],
-      source: { name: "Interfax-Ukraine", url: "https://interfax.com.ua/news/press-conference/1252617-amp.html" },
+      tags: [
+        "Ukraine",
+        "Wind",
+        "Grid"
+      ],
+      source: {
+        name: "Interfax-Ukraine",
+        url: "https://interfax.com.ua/news/press-conference/1252617-amp.html"
+      },
       en: {
         title: "Ukraine connects 589.4 MW of new wind capacity in 2026",
         summary: "On 15 December, Andriy Konechenkov, chair of the Ukrainian Wind Energy Association, said Ukraine had connected 589.4 MW of new wind capacity to the grid so far in 2026. He said wind farms with a combined capacity of 394 MW were completed during the previous four years of war."
@@ -52,8 +110,16 @@ window.KRON_NEWS = {
     {
       id: "2026-07-14-solar-eu-record",
       date: "2026-07-14",
-      tags: ["Europe", "Solar", "Markets", "Grid"],
-      source: { name: "Euronews", url: "https://www.euronews.com/2026/07/14/solar-generated-record-25-of-eu-power-in-june-with-germany-spain-and-poland-leading-the-ra" },
+      tags: [
+        "Europe",
+        "Solar",
+        "Markets",
+        "Grid"
+      ],
+      source: {
+        name: "Euronews",
+        url: "https://www.euronews.com/2026/07/14/solar-generated-record-25-of-eu-power-in-june-with-germany-spain-and-poland-leading-the-ra"
+      },
       en: {
         title: "Solar hits record 25% of EU electricity in June, becoming top source",
         summary: "Solar generated a record 52 TWh in June 2026, accounting for a quarter of EU electricity generation and leading nuclear (21%), gas (15%) and wind (14%). Solar accounted for 36% of generation in Germany and 34% in Spain, according to energy think tank Ember."
@@ -66,8 +132,16 @@ window.KRON_NEWS = {
     {
       id: "2026-07-10-poland-offshore-wind",
       date: "2026-07-10",
-      tags: ["Europe", "Wind", "Grid", "Investment"],
-      source: { name: "offshoreWIND.biz", url: "https://www.offshorewind.biz/2026/07/10/poland-receives-its-first-electricity-from-offshore-wind-as-baltic-power-starts-delivering/" },
+      tags: [
+        "Europe",
+        "Wind",
+        "Grid",
+        "Investment"
+      ],
+      source: {
+        name: "offshoreWIND.biz",
+        url: "https://www.offshorewind.biz/2026/07/10/poland-receives-its-first-electricity-from-offshore-wind-as-baltic-power-starts-delivering/"
+      },
       en: {
         title: "Poland's first offshore wind farm, Baltic Power, starts delivering to grid",
         summary: "Poland's first offshore wind farm, the 1.2 GW Baltic Power project owned by ORLEN and Northland Power, delivered its first electricity to the national grid on 10 July 2026. Once fully commissioned this autumn, its 76 turbines are expected to generate around 4 TWh a year, covering roughly 3% of Poland's electricity demand."
@@ -80,8 +154,16 @@ window.KRON_NEWS = {
     {
       id: "2026-07-06-eu-quarterly-solar-ev",
       date: "2026-07-06",
-      tags: ["Europe", "Solar", "Markets", "Policy"],
-      source: { name: "European Commission", url: "https://energy.ec.europa.eu/news/quarterly-reports-show-surge-solar-energy-and-e-vehicles-record-highs-2025-2026-07-06_en" },
+      tags: [
+        "Europe",
+        "Solar",
+        "Markets",
+        "Policy"
+      ],
+      source: {
+        name: "European Commission",
+        url: "https://energy.ec.europa.eu/news/quarterly-reports-show-surge-solar-energy-and-e-vehicles-record-highs-2025-2026-07-06_en"
+      },
       en: {
         title: "EU quarterly reports: solar and EV sales hit record highs in 2025",
         summary: "The European Commission's latest quarterly energy reports show solar generation rose 18% to 275 TWh in 2025, as the EU added close to 70 GW of new renewable capacity — 56 GW of it solar. EV sales also hit a record 2.89 million (+31%), while the European power benchmark averaged €85/MWh."
@@ -94,8 +176,16 @@ window.KRON_NEWS = {
     {
       id: "2026-06-27-ukraine-energy-deals",
       date: "2026-06-27",
-      tags: ["Ukraine", "Investment", "Wind", "Policy"],
-      source: { name: "Ukrainska Pravda", url: "https://www.pravda.com.ua/eng/news/2026/06/27/8041378/" },
+      tags: [
+        "Ukraine",
+        "Investment",
+        "Wind",
+        "Policy"
+      ],
+      source: {
+        name: "Ukrainska Pravda",
+        url: "https://www.pravda.com.ua/eng/news/2026/06/27/8041378/"
+      },
       en: {
         title: "Ukraine signs nearly €2bn in energy deals at Recovery Conference",
         summary: "At the Ukraine Recovery Conference 2026 in Gdańsk, Ukraine signed 28 agreements worth nearly €2 billion to rebuild and expand its energy sector. Deals include €900 million for a 650 MW gas turbine plant, financing for new wind farms, and a €90 million EBRD loan for Ukrenergo substation repairs."
@@ -107,6 +197,14 @@ window.KRON_NEWS = {
     }
   ],
   comments: {
+    "2026-12-21-enbw-neckarwestheim-battery": {
+      en: "Former power plant sites can suit storage because developers may be able to reuse existing grid infrastructure.",
+      uk: "Майданчики колишніх електростанцій можуть підходити для накопичувачів, адже там іноді вдається використати наявну мережеву інфраструктуру."
+    },
+    "2026-12-18-ukraine-green-auctions-2027": {
+      en: "Before preparing a bid, a developer should check that the site is in an eligible region and has a realistic route to grid connection.",
+      uk: "Перш ніж готувати заявку, девелоперу варто перевірити, чи розташована ділянка у визначеній області та чи реально там приєднатися до мережі."
+    },
     "2026-12-18-entsoe-grid-interconnections": {
       en: "For a solar farm, the practical question is whether the local grid can carry surplus power to the new cross-border line at midday.",
       uk: "Для власника СЕС важливо, чи зможе місцева мережа передати полуденний надлишок електроенергії до нової міждержавної лінії."
