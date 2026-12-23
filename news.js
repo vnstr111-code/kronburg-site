@@ -19,8 +19,29 @@
    ──────────────────────────────────────────────────────────── */
 window.KRON_NEWS = {
   enabled: true,
-  updated: "2026-12-22",
+  updated: "2026-12-23",
   items: [
+    {
+      id: "2026-12-21-poland-electricity-levy-aid",
+      date: "2026-12-21",
+      tags: [
+        "Europe",
+        "Policy",
+        "Prices"
+      ],
+      source: {
+        name: "The Brussels Times",
+        url: "https://www.brusselstimes.com/eu-affairs/2459805/eu-backs-e670m-polish-aid-scheme-to-cut-electricity-levy-rates"
+      },
+      en: {
+        title: "EU approves €670 million Polish scheme to cut electricity levies for industry",
+        summary: "The European Commission has approved a €670 million Polish state aid scheme for 2026–2036 that cuts electricity levies by 15% or 25% for companies in eligible sectors, depending on their relocation risk. Levies cannot fall below €0.5 per MWh. Recipients must meet at least one condition: implement certain energy audit recommendations, invest at least 50% of the aid in projects that substantially cut greenhouse gas emissions, or cover at least 30% of their electricity consumption from carbon-free sources."
+      },
+      uk: {
+        title: "ЄС схвалив польську програму на 670 млн євро для зниження енергозборів для промисловості",
+        summary: "Європейська Комісія схвалила польську програму державної допомоги на 670 млн євро на 2026–2036 роки, яка зменшує збори у складі плати за електроенергію на 15% або 25% для компаній із визначених галузей залежно від ризику перенесення виробництва. Збори не можуть бути нижчими за 0,5 євро за МВт·год. Отримувачі мають виконати щонайменше одну з умов: упровадити певні рекомендації енергоаудиту, вкласти щонайменше 50% допомоги в проєкти, що суттєво скорочують викиди парникових газів, або покривати щонайменше 30% споживання електроенергії з безвуглецевих джерел."
+      }
+    },
     {
       id: "2026-12-21-enbw-neckarwestheim-battery",
       date: "2026-12-21",
@@ -197,6 +218,10 @@ window.KRON_NEWS = {
     }
   ],
   comments: {
+    "2026-12-21-poland-electricity-levy-aid": {
+      en: "An industrial consumer can start by checking how much of its hourly demand carbon-free supply could realistically cover.",
+      uk: "Промисловому споживачеві варто спершу з’ясувати, яку частку його погодинного попиту реально покрити безвуглецевою електроенергією."
+    },
     "2026-12-21-enbw-neckarwestheim-battery": {
       en: "Former power plant sites can suit storage because developers may be able to reuse existing grid infrastructure.",
       uk: "Майданчики колишніх електростанцій можуть підходити для накопичувачів, адже там іноді вдається використати наявну мережеву інфраструктуру."
