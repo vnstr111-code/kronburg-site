@@ -22,6 +22,27 @@ window.KRON_NEWS = {
   updated: "2026-12-28",
   items: [
     {
+      id: "2026-12-24-ukraine-nerc-2205-imbalance-costs",
+      date: "2026-12-24",
+      tags: [
+        "Ukraine",
+        "Policy",
+        "Markets"
+      ],
+      source: {
+        name: "НКРЕКП",
+        url: "https://www.nerc.gov.ua/acts/pro-vnesennia-zmin-do-postanovy-nkrekp-vid-26-kvitnia-2019-roku-641"
+      },
+      en: {
+        title: "Ukraine’s energy regulator corrects two formulas for sharing imbalance costs",
+        summary: "Resolution 2205 corrects an error in the standard contract for members of the Guaranteed Buyer’s balancing group. When calculating a producer’s share for positive deviations from forecast, both formulas again use the sum of the group members’ positive deviations as the denominator. The correction applies from 1 December 2026, when Resolution 1770 took effect."
+      },
+      uk: {
+        title: "НКРЕКП виправила дві формули розподілу витрат на небаланси",
+        summary: "Постановою № 2205 НКРЕКП виправила помилку в типовому договорі для учасників балансуючої групи «Гарантованого покупця». Коли частку виробника розраховують за додатними відхиленнями від прогнозу, у знаменнику обох формул знову використовують суму таких відхилень усіх учасників групи. Зміни застосовують із 1 грудня 2026 року, коли набрала чинності постанова № 1770."
+      }
+    },
+    {
       id: "2026-12-23-germany-grid-charges-reform",
       date: "2026-12-23",
       tags: [
@@ -240,6 +261,10 @@ window.KRON_NEWS = {
     }
   ],
   comments: {
+    "2026-12-24-ukraine-nerc-2205-imbalance-costs": {
+      en: "When checking December charges, producers should look at hours when both their own output and the group’s total output exceeded forecasts.",
+      uk: "Під час звірки грудневих нарахувань варто перевірити години, коли і виробник, і група загалом відпустили в мережу більше електроенергії, ніж прогнозували."
+    },
     "2026-12-23-germany-grid-charges-reform": {
       en: "Storage developers should keep clear records of their investments, as grid operators will assess each project separately.",
       uk: "Девелоперам накопичувачів варто ретельно документувати інвестиції, адже оператори мереж оцінюватимуть кожен проєкт окремо."
