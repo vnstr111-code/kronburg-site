@@ -19,8 +19,30 @@
    ──────────────────────────────────────────────────────────── */
 window.KRON_NEWS = {
   enabled: true,
-  updated: "2026-12-23",
+  updated: "2026-12-28",
   items: [
+    {
+      id: "2026-12-23-germany-grid-charges-reform",
+      date: "2026-12-23",
+      tags: [
+        "Europe",
+        "Policy",
+        "Grid",
+        "Prices"
+      ],
+      source: {
+        name: "pv magazine Global",
+        url: "https://www.pv-magazine.com/2026/12/23/germany-finalizes-grid-tariff-reform-keeps-battery-storage-deadline/"
+      },
+      en: {
+        title: "Germany to charge larger power generators for grid feed-in capacity from 2029",
+        summary: "Germany's Federal Network Agency has finalised rules under which generation facilities above 30 kW will pay an annual charge on agreed feed-in capacity from 1 January 2029. The agency expects the charge to start at between €4 and €7 per kW a year, while existing installations and projects with substantial investment made before the decision are exempt for 20 years from commissioning. Battery storage projects must reach a final investment decision by 31 December 2026 to qualify for transitional protection."
+      },
+      uk: {
+        title: "Німеччина з 2029 року запровадить плату за потужність подачі струму в мережу",
+        summary: "Федеральне мережеве агентство Німеччини остаточно затвердило правила, за якими генерувальні установки потужністю понад 30 кВт з 1 січня 2029 року щороку платитимуть за погоджену потужність подачі електроенергії в мережу. Агентство очікує, що спочатку плата становитиме від 4 до 7 євро за кВт на рік, а наявні установки та проєкти, у які до ухвалення рішення вклали значні кошти, звільнено від неї на 20 років від дати введення в експлуатацію. Щоб отримати перехідний захист, проєкти батарейних накопичувачів мають дійти до остаточного інвестиційного рішення до 31 грудня 2026 року."
+      }
+    },
     {
       id: "2026-12-21-poland-electricity-levy-aid",
       date: "2026-12-21",
@@ -218,6 +240,10 @@ window.KRON_NEWS = {
     }
   ],
   comments: {
+    "2026-12-23-germany-grid-charges-reform": {
+      en: "Storage developers should keep clear records of their investments, as grid operators will assess each project separately.",
+      uk: "Девелоперам накопичувачів варто ретельно документувати інвестиції, адже оператори мереж оцінюватимуть кожен проєкт окремо."
+    },
     "2026-12-21-poland-electricity-levy-aid": {
       en: "An industrial consumer can start by checking how much of its hourly demand carbon-free supply could realistically cover.",
       uk: "Промисловому споживачеві варто спершу з’ясувати, яку частку його погодинного попиту реально покрити безвуглецевою електроенергією."
