@@ -19,8 +19,30 @@
    ──────────────────────────────────────────────────────────── */
 window.KRON_NEWS = {
   enabled: true,
-  updated: "2026-12-28",
+  updated: "2026-12-29",
   items: [
+    {
+      id: "2026-12-28-switzerland-solar-feed-in-prices",
+      date: "2026-12-28",
+      tags: [
+        "Solar",
+        "Prices",
+        "Europe",
+        "Markets"
+      ],
+      source: {
+        name: "ee-news.ch",
+        url: "https://ee-news.ch/a/vese-golfkrise-als-retterin-der-solarstromverguetungen-2027"
+      },
+      en: {
+        title: "How Swiss grid operators will pay for solar power in 2027",
+        summary: "VESE, an association of independent power producers, surveyed Switzerland’s 30 largest distribution grid operators. From 1 January 2027, about half will pay solar producers the market price at the time of export to the grid, while about a third will keep fixed rates. VESE expects the average payment for guarantees of origin to fall by about 29% in 2027 compared with 2026."
+      },
+      uk: {
+        title: "Як у Швейцарії платитимуть за сонячну електроенергію у 2027 році",
+        summary: "Асоціація VESE опитала 30 найбільших операторів систем розподілу електроенергії у Швейцарії. З 1 січня 2027 року близько половини з них платитимуть виробникам за ринковою ціною на момент відпуску електроенергії в мережу, а приблизно третина збереже фіксовану ціну. За оцінкою VESE, середня плата за гарантії походження електроенергії у 2027 році знизиться приблизно на 29% порівняно з 2026 роком."
+      }
+    },
     {
       id: "2026-12-24-ukraine-nerc-2205-imbalance-costs",
       date: "2026-12-24",
@@ -261,6 +283,10 @@ window.KRON_NEWS = {
     }
   ],
   comments: {
+    "2026-12-28-switzerland-solar-feed-in-prices": {
+      uk: "Підприємству з даховою СЕС варто порівняти економію від власного споживання опівдні з доходом від продажу тієї ж електроенергії.",
+      en: "A business with rooftop solar can compare the midday savings from using its own power with what it would earn by exporting it."
+    },
     "2026-12-24-ukraine-nerc-2205-imbalance-costs": {
       en: "When checking December charges, producers should look at hours when both their own output and the group’s total output exceeded forecasts.",
       uk: "Під час звірки грудневих нарахувань варто перевірити години, коли і виробник, і група загалом відпустили в мережу більше електроенергії, ніж прогнозували."
