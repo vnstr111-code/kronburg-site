@@ -19,8 +19,29 @@
    ──────────────────────────────────────────────────────────── */
 window.KRON_NEWS = {
   enabled: true,
-  updated: "2026-12-29",
+  updated: "2027-01-01",
   items: [
+    {
+      id: "2027-01-01-kronburg-kyiv-residential-energy",
+      date: "2027-01-01",
+      tags: [
+        "Ukraine",
+        "Solar",
+        "Grid"
+      ],
+      source: {
+        name: "Kronburg",
+        url: "https://kronburg.energy/uk/#contacts"
+      },
+      en: {
+        title: "Kronburg plans a backup power project for residential buildings in Kyiv",
+        summary: "Kronburg is preparing a project to help residential buildings in Kyiv keep the power on during outages. The concept combines rooftop solar panels, battery storage and gas-fired backup generators in a single system. The project is at the preparatory stage, and the solution for each building will depend on a technical survey."
+      },
+      uk: {
+        title: "Kronburg планує проєкт автономного енергоживлення житлових будинків у Києві",
+        summary: "Kronburg готує проєкт, який має допомогти житловим будинкам Києва залишатися зі світлом під час відключень. Концепція поєднує сонячні панелі на дахах, акумулятори та резервні газові генератори в єдиній системі. Проєкт перебуває на етапі підготовки, а рішення для кожного будинку залежатиме від технічного обстеження."
+      }
+    },
     {
       id: "2026-12-28-switzerland-solar-feed-in-prices",
       date: "2026-12-28",
